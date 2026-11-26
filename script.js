@@ -145,7 +145,24 @@ $("cotizar").addEventListener("click", () => {
   window.open(`https://wa.me/${+50671142542}?text=${encodeURIComponent(mensaje)}`, "_blank");
 });
 
+// Carrusel del HERO 
 
+const slides = document.querySelectorAll(".slide");
+let actual = 0;
+
+function mostrar(i){
+    actual = i % slides.length;
+    slides.forEach((s,n) => {
+        s.classList.toggle("opacity-100", n === actual);
+        s.classList.toggle("opacity-0", n !== actual);
+    });
+}
+
+//No animar si la persona pide menos moviento en su pagina
+
+if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+    setInterval(() => mostrar(actual + 1), 5000);
+}
 
 pintarProductos();
 actualizar();
