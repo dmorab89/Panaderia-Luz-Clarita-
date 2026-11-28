@@ -80,17 +80,26 @@
     <section id="diferencias" class="max-w-6xl mx-auto px-4 py-24">
         <h2 class=" font-display text-3xl font-extrabold mb-8">Nuestras Caracteristicas</h2>
         <div class="grid sm:grid-cols-3 gap-6">
-            <div class="border-l-4 border-naranja pl-4">
-                <h3 class="font-bold text-lg">Artesanal</h3>
-                <p class="text-cafe/80 mt-1">Amasado y formado a mano, con fermentaciones lentas</p>
+            <div class="pl-4 flex items-center gap-4">
+                <img  src="src/img/logo1.png" alt="Artesanal" class="h-40 w-40 mb-2 ">
+                <div>
+                    <h3 class="font-bold text-lg">Artesanal</h3>
+                    <p class="text-cafe/80 mt-1">Amasado y formado a mano, con fermentaciones lentas</p>
+                </div>
             </div>
-            <div class="border-l-4 border-naranja pl-4">
-                <h3 class="font-bold text-lg">Sin preservantes</h3>
-                <p class="text-cafe/80 mt-1">Solo ingredientes reales. Por eso se hornea fresco todos los días</p>
+            <div class=" pl-4 flex items-center gap-4">
+                <img src="src/img/logo2.png" alt="Sin preservantes" class="h-40 w-40 mb-2 m-auto">
+                <diV>
+                    <h3 class="font-bold text-lg">Sin preservantes</h3>
+                    <p class="text-cafe/80 mt-1">Solo ingredientes reales. Por eso se hornea fresco todos los días</p>
+                </diV>
             </div>
-            <div class="border-l-4 border-naranja pl-4">
-                <h3 class="font-bold text-lg">Variedad</h3>
-                <p class="text-cafe/80 mt-1">Del pan de cada día a tortas y bocadillos para tus eventos</p>
+            <div class="pl-4 flex items-center gap-4">
+                <img src="src/img/logo3.png" alt="Variedad" class="h-37 w-36 mb-2 m-auto">
+                <div>
+                    <h3 class="font-bold text-lg">Variedad</h3>
+                    <p class="text-cafe/80 mt-1">Del pan de cada día a tortas y bocadillos para tus eventos</p>
+                </div>
             </div>
         </div>
     </section>
@@ -99,12 +108,12 @@
 
     <section id="productos" class="bg-arena/30 py-16">
         <div class="max-w-6xl mx-auto px-4">
-            <h2 class="font-display text-3xl font-extrabold mb-6">Nuestros Productos</h2>
+            <h2 class="font-display text-3xl font-extrabold mb-6">Bocadillos y Promociones</h2>
             <div id="filtros" class="flex flex-wrap gap-2 mb-8">
                 <button data-cat="todos" class="filtro">Todos</button>
-                <button data-cat="panaderia" class="filtro">Panaderia</button>
-                <button data-cat="reposteria" class="filtro">Reposteria</button>
-                <button data-cat="bocadillos" class="filtro">Bocadillos</button>
+                <button data-cat="salado" class="filtro">Salado</button>
+                <button data-cat="dulce" class="filtro">Dulce</button>
+                <button data-cat="promociones" class="filtro">Promociones</button>
             </div>
             <div id="listaProductos" class="grid grid-cols-2 md:grid-cols-4 gap-4"></div>
         </div>
