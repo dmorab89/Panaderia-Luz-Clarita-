@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cafe:#3d2817;
+  --color-arena: #d4c4a8;
+  --color-naranja: #e8821a;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+}
+
+.filtro { @apply px-4 py-2 rounded-full border border-cafe/30 text-sm font-medium hover:bg-naranja hover:border-naranja hover:text-cafe; }
+.filtro.activo { @apply bg-naranja text-white border-cafe; }
